@@ -1,0 +1,18 @@
+[
+  {
+    "student": "Alice Johnson",
+    "company": "TechCorp"
+  },
+  {
+    "student": "Bob Smith",
+    "company": "InnoSoft"
+  },
+  {
+    "student": "Carol Davis",
+    "company": "DataWorks"
+  },
+  {
+    "student": "David Wilson",
+    "company": "CloudPeak"
+  }
+]
